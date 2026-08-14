@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 4,
+  "kind": "website",
+  "websiteId": "019ff6ef-b726-7034-a3fa-532e1c0595dd",
+  "projectType": "frontend",
+  "layout": "selfHostClient",
+  "template": {
+    "id": "react",
+    "version": "prod_selfhost"
+  },
+  "build": {
+    "command": "pnpm --filter client build",
+    "distDir": "apps/client/dist"
+  },
+  "backend": {
+    "enabled": false
+  },
+  "deployment": {},
+  "capabilities": {},
+  "backendBaseline": {
+    "fingerprint": "9448d8a885341911e2f49d385e7b462f6f9dcbe6de2a43d207f774e06ebd3b28",
+    "paths": [
+      "apps/server/_core",
+      "apps/server/db",
+      "apps/server/middlewares",
+      "apps/server/routes",
+      "apps/server/services",
+      "apps/server/migrations",
+      "apps/server/package.json",
+      "apps/server/vite.config.ts",
+      "apps/server/tsconfig.json",
+      "packages/shared"
+    ]
+  },
+  "repository": {
+    "initId": "5d94664f-9531-4261-90c2-f20b8791d857",
+    "state": "active",
+    "repositoryId": 280170,
+    "owner": "PROD_7139449087556981800",
+    "name": "019ff6ef-b726-7034-a3fa-532e1c0595dd",
+    "host": "gitea.skywork.ai",
+    "webUrl": "https://gitea.skywork.ai/PROD_7139449087556981800/019ff6ef-b726-7034-a3fa-532e1c0595dd",
+    "sshUrl": "ssh://git@gitea.skywork.ai/PROD_7139449087556981800/019ff6ef-b726-7034-a3fa-532e1c0595dd.git",
+    "cloneUrl": "https://gitea.skywork.ai/PROD_7139449087556981800/019ff6ef-b726-7034-a3fa-532e1c0595dd.git",
+    "initialCommitId": "2398d21581f1cf81339c61a2272e8ffe718785c6"
+  }
+}
